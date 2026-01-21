@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashion Hub - Premium Clothing Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- cookie notification -->
+    <div class="cookie-notification" id="cookieNotification">
+      <div class="cookie-content">
+        <p>
+          We use cookies to enhance your experience. By continuing to visit this
+          site you agree to our use of cookies.
+        </p>
+        <div class="cookie-buttons">
+          <button class="btn-accept" id="acceptCookies">Accept</button>
+          <button class="btn-decline" id="declineCookies">Decline</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- scroll to top button -->
+    <button class="scroll-to-top" id="scrollToTop">
+      <span>&uarr;</span>
+    </button>
+
+    <!-- header -->
+    <header class="header" id="mainHeader">
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">
+            <h1>Fashion<span>Hub</span></h1>
+          </div>
+
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li class="dropdown">
+              <a href="#categories" class="dropdown-toggle nav-link"
+                >Categories</a
+              >
+              <ul class="dropdown-menu">
+                <li><a href="#products" data-category="men">Men's Wear</a></li>
+                <li>
+                  <a href="#products" data-category="women">Women's Wear</a>
+                </li>
+                <li><a href="#products" data-category="kids">Kids' Wear</a></li>
+                <li>
+                  <a href="#products" data-category="accessories"
+                    >Accessories</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li><a href="#products" class="nav-link">Shop</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+
+          <div class="nav-actions">
+            <button class="btn-signin" id="openModal">Sign In</button>
+            <div class="burger" id="burger">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- hero section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content animate-on-scroll">
+          <h2>New Season Collection 2026</h2>
+          <h1>Elevate Your Style</h1>
+          <p>
+            Discover the latest trends in fashion. Premium quality clothing for
+            every occasion.
+          </p>
+          <div class="hero-buttons">
+            <a href="#products" class="btn-primary">Shop Now</a>
+            <a href="#categories" class="btn-secondary">Explore Categories</a>
+          </div>
+        </div>
+        <div class="hero-image animate-on-scroll">
+          <div class="hero-placeholder">
+            <img src="images/hero-image.png" alt="Fashion Collection 2026" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- categories section -->
+    <section class="categories" id="categories">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <h2>Shop by Category</h2>
+          <p>Find your perfect style</p>
+        </div>
+
+        <div class="category-grid">
+          <article class="category-card animate-on-scroll" data-category="men">
+            <div class="category-image">
+              <img
+                src="images/category-men.jpg"
+                alt="Men's Wear"
+                class="category-img"
+              />
+              <div class="category-overlay">
+                <button class="view-btn">View Collection</button>
+              </div>
+            </div>
+            <div class="category-info">
+              <h3>Men's Wear</h3>
+              <p>Stylish & Modern</p>
+              <span class="category-link">Shop Now &rarr;</span>
+            </div>
+          </article>
+
+          <article
+            class="category-card animate-on-scroll"
+            data-category="women"
+          >
+            <div class="category-image">
+              <img
+                src="images/category-women.jpg"
+                alt="Women's Wear"
+                class="category-img"
+              />
+              <div class="category-overlay">
+                <button class="view-btn">View Collection</button>
+              </div>
+            </div>
+            <div class="category-info">
+              <h3>Women's Wear</h3>
+              <p>Elegant & Chic</p>
+              <span class="category-link">Shop Now &rarr;</span>
+            </div>
+          </article>
+
+          <article class="category-card animate-on-scroll" data-category="kids">
+            <div class="category-image">
+              <img
+                src="images/category-kids.jpg"
+                alt="Kids' Wear"
+                class="category-img"
+              />
+              <div class="category-overlay">
+                <button class="view-btn">View Collection</button>
+              </div>
+            </div>
+            <div class="category-info">
+              <h3>Kids' Wear</h3>
+              <p>Comfortable & Fun</p>
+              <span class="category-link">Shop Now &rarr;</span>
+            </div>
+          </article>
+
+          <article
+            class="category-card animate-on-scroll"
+            data-category="accessories"
+          >
+            <div class="category-image">
+              <img
+                src="images/category-accessories.jpg"
+                alt="Accessories"
+                class="category-img"
+              />
+              <div class="category-overlay">
+                <button class="view-btn">View Collection</button>
+              </div>
+            </div>
+            <div class="category-info">
+              <h3>Accessories</h3>
+              <p>Complete Your Look</p>
+              <span class="category-link">Shop Now &rarr;</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- products section -->
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <h2>Featured Products</h2>
+          <p>Handpicked items just for you</p>
+        </div>
+
+        <!-- product filter -->
+        <div class="product-filter animate-on-scroll">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="men">Men</button>
+          <button class="filter-btn" data-filter="women">Women</button>
+          <button class="filter-btn" data-filter="kids">Kids</button>
+          <button class="filter-btn" data-filter="accessories">
+            Accessories
+          </button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <div class="loading">Loading products...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text animate-on-scroll">
+            <h2>About Fashion Hub</h2>
+            <p>
+              We are passionate about bringing you the latest fashion trends
+              with premium quality clothing. Our mission is to make fashion
+              accessible to everyone while maintaining the highest standards of
+              quality and style.
+            </p>
+            <p>
+              With years of experience in the fashion industry, we deploy
+              collections that offers designs with timeless classics.
+            </p>
+            <ul class="features-list">
+              <li>Premium Quality Materials</li>
+              <li>Latest Fashion Trends</li>
+              <li>Worldwide Shipping</li>
+              <li>30-Day Returns</li>
+            </ul>
+          </div>
+          <div class="about-image animate-on-scroll">
+            <div class="about-placeholder">
+              <img src="images/about-image.jpg" alt="About Fashion Hub" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <h2>Get In Touch</h2>
+          <p>We'd love to hear from you</p>
+        </div>
+
+        <div class="contact-wrapper">
+          <div class="contact-info animate-on-scroll">
+            <div class="info-card">
+              <div class="info-icon">📍</div>
+              <h3>Address</h3>
+              <p>Tbilisi, City Mall<br />Tbilisi, East Point</p>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">📧</div>
+              <h3>Email</h3>
+              <p>info@fashionhub.com<br />support@fashionhub.com</p>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">📱</div>
+              <h3>Phone</h3>
+              <p>+995 (555) 555-555<br />Mon-Fri 9:00-21:00</p>
+            </div>
+          </div>
+
+          <form class="contact-form animate-on-scroll" id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" required />
+              <span class="error-message"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required />
+              <span class="error-message"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" />
+              <span class="error-message"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+              <span class="error-message"></span>
+            </div>
+
+            <button type="submit" class="btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-col">
+            <h3>Fashion<span>Hub</span></h3>
+            <p>Your destination for premium fashion and style.</p>
+            <div class="social-links"></div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#products">Shop</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Categories</h4>
+            <ul>
+              <li><a href="#products">Men's Wear</a></li>
+              <li><a href="#products">Women's Wear</a></li>
+              <li><a href="#products">Kids' Wear</a></li>
+              <li><a href="#products">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p>Subscribe for updates and exclusive offers</p>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" placeholder="Your email" required />
+              <button type="submit">→</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 FashionHub. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- login/register -->
+    <div class="modal" id="authModal">
+      <div class="modal-content">
+        <span class="modal-close" id="closeModal">&times;</span>
+
+        <div class="auth-tabs">
+          <button class="auth-tab active" data-tab="login">Login</button>
+          <button class="auth-tab" data-tab="register">Register</button>
+        </div>
+
+        <!-- login form -->
+        <form class="auth-form" id="loginForm">
+          <h2>Welcome Back</h2>
+
+          <div class="form-group">
+            <label for="loginEmail">Email Address *</label>
+            <input type="email" id="loginEmail" name="email" required />
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Password *</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="loginPassword"
+                name="password"
+                required
+              />
+              <button
+                type="button"
+                class="toggle-password"
+                data-target="loginPassword"
+              >
+                Show
+              </button>
+            </div>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-options">
+            <label class="checkbox-label">
+              <input type="checkbox" name="remember" />
+              <span>Remember me</span>
+            </label>
+            <a href="#" class="forgot-link">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full">Login</button>
+        </form>
+
+        <!-- register form -->
+        <form class="auth-form hidden" id="registerForm">
+          <h2>Create Account</h2>
+
+          <div class="form-group">
+            <label for="regName">Full Name *</label>
+            <input type="text" id="regName" name="name" required />
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="regEmail">Email Address *</label>
+            <input type="email" id="regEmail" name="email" required />
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="regPassword">Password *</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="regPassword"
+                name="password"
+                required
+              />
+              <button
+                type="button"
+                class="toggle-password"
+                data-target="regPassword"
+              >
+                Show
+              </button>
+            </div>
+            <span class="error-message"></span>
+            <small
+              >Minimum 8 characters, include uppercase, lowercase, and
+              number</small
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="regConfirmPassword">Confirm Password *</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="regConfirmPassword"
+                name="confirmPassword"
+                required
+              />
+              <button
+                type="button"
+                class="toggle-password"
+                data-target="regConfirmPassword"
+              >
+                Show
+              </button>
+            </div>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" name="terms" required />
+              <span>I agree to the Terms and Conditions *</span>
+            </label>
+            <span class="error-message"></span>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full">
+            Create Account
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
